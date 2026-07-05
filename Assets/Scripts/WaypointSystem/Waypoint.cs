@@ -1,11 +1,11 @@
 using UnityEngine;
 
-namespace WaypointSystem.Point
+namespace WaypointSystem
 {
     public class Waypoint : MonoBehaviour
     {
-        [SerializeField] internal Waypoint _previousWaypoint;
-        [SerializeField] internal Waypoint _nextWaypoint;
+        public Waypoint _previousWaypoint;
+        public Waypoint _nextWaypoint;
 
         [Range(0, 5)]
         [SerializeField] internal float _wigth = 1f;

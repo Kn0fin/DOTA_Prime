@@ -11,12 +11,12 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fa417b1a-5413-402f-88a3-0196c492958f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/WaypointSystem/WaypointEditor.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/WaypointSystem/WaypointEditor.cs.meta" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Materials/Map/Ground.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Materials/Map/Ground.mat" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Packages/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/manifest.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/packages-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/ProjectSettings/ShaderGraphSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ShaderGraphSettings.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/WaypointSystem/Editor.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/WaypointSystem/Editor/WaypointManagerEditor.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/WaypointSystem/Editor/WaypointManagerEditor.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.DOTA_Prime/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.DOTA_Prime/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/WaypointSystem/Waypoint.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/WaypointSystem/Waypoint.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/WaypointSystem/WaypointEditor.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/WaypointSystem/WaypointEditor.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -27,7 +27,9 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/WaypointSystem/Editor/WaypointManagerEditor.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/WaypointSystem/WaypointEditor.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$APPLICATION_CONFIG_DIR$/resharper-host/DecompilerCache/decompiler/5016c3a47c2a4a0cbfa8e12eb592279ba6a600/4c/6595a559/MenuItem.cs" root0="SKIP_HIGHLIGHTING" />
   </component>
   <component name="McpProjectServerCommands">
     <commands />
@@ -35,61 +37,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="9.612421800674127E-210" />
-      <entry key="MS500" value="1.6518892006004893E-42" />
-      <entry key="S2" value="7.103835948511849E-11" />
-      <entry key="S5" value="2.1095447367033593E-4" />
-      <entry key="S10" value="0.032166247877047964" />
-      <entry key="S30" value="1.0188629418946438" />
-      <entry key="S60" value="2.6758965320616857" />
-      <entry key="M2" value="4.949861559879003" />
-      <entry key="M5" value="15.769895204261017" />
-      <entry key="M10" value="46.315494088068895" />
-      <entry key="M15" value="75.76286086318953" />
-      <entry key="M30" value="133.88648271062436" />
-      <entry key="H1" value="183.54627917392568" />
-      <entry key="H2" value="216.61380949639204" />
-      <entry key="H4" value="235.78767621744993" />
-      <entry key="D1" value="253.31314059483194" />
-      <entry key="W1" value="256.46945922374033" />
+      <entry key="MS100" value="1.0000000000000042" />
+      <entry key="MS500" value="1.0013266485843781" />
+      <entry key="S2" value="1.1986696539072663" />
+      <entry key="S5" value="1.794073336779435" />
+      <entry key="S10" value="3.0233481679068235" />
+      <entry key="S30" value="8.72293836811227" />
+      <entry key="S60" value="15.74800202554504" />
+      <entry key="M2" value="24.079551133096416" />
+      <entry key="M5" value="43.57118665623017" />
+      <entry key="M10" value="79.58211685888385" />
+      <entry key="M15" value="114.2183044922308" />
+      <entry key="M30" value="200.8294183124051" />
+      <entry key="H1" value="306.5833955582179" />
+      <entry key="H2" value="398.22368507051107" />
+      <entry key="H4" value="460.2249045137527" />
+      <entry key="D1" value="523.0174334324178" />
+      <entry key="W1" value="534.9710527740899" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000000000697749" />
-      <entry key="S5" value="1.0000866939252966" />
-      <entry key="S10" value="1.0097553653504483" />
-      <entry key="S30" value="1.3336874135000323" />
-      <entry key="S60" value="1.9963246025555423" />
-      <entry key="M2" value="3.0016976980847425" />
-      <entry key="M5" value="6.441764905379347" />
-      <entry key="M10" value="14.39060196408144" />
-      <entry key="M15" value="21.737767734265628" />
-      <entry key="M30" value="35.88860137188154" />
-      <entry key="H1" value="47.74251851544565" />
-      <entry key="H2" value="55.54698432039721" />
-      <entry key="H4" value="60.04492699020513" />
-      <entry key="D1" value="64.14028324157086" />
-      <entry key="W1" value="64.87632449625124" />
+      <entry key="MS100" value="1.457664806801304E-116" />
+      <entry key="MS500" value="6.80348659926081E-24" />
+      <entry key="S2" value="1.6152809379938752E-6" />
+      <entry key="S5" value="0.00505423121894024" />
+      <entry key="S10" value="0.0942991018826686" />
+      <entry key="S30" value="1.0235048219923062" />
+      <entry key="S60" value="2.166917476509169" />
+      <entry key="M2" value="3.579507084371291" />
+      <entry key="M5" value="6.994474926435073" />
+      <entry key="M10" value="13.904516580309648" />
+      <entry key="M15" value="20.921135084951484" />
+      <entry key="M30" value="39.66247303028357" />
+      <entry key="H1" value="63.63232855076061" />
+      <entry key="H2" value="84.76117950262797" />
+      <entry key="H4" value="99.14156712627633" />
+      <entry key="D1" value="113.74452610503883" />
+      <entry key="W1" value="116.52754439488544" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.02468879099573053" />
-      <entry key="MS500" value="0.47697977527377905" />
-      <entry key="S2" value="0.8310458617048135" />
-      <entry key="S5" value="0.92892174809219" />
-      <entry key="S10" value="1.004219839572979" />
-      <entry key="S30" value="2.324993100985654" />
-      <entry key="S60" value="4.639947780403573" />
-      <entry key="M2" value="7.916468537662191" />
-      <entry key="M5" value="22.16701984377483" />
-      <entry key="M10" value="60.6426393807676" />
-      <entry key="M15" value="97.43174093387192" />
-      <entry key="M30" value="169.71467235929134" />
-      <entry key="H1" value="231.24768194764468" />
-      <entry key="H2" value="272.13664806486304" />
-      <entry key="H4" value="295.81949764322786" />
-      <entry key="D1" value="317.4510830152191" />
-      <entry key="W1" value="321.34544529952456" />
+      <entry key="MS100" value="0.8235910172675766" />
+      <entry key="MS500" value="0.963207135895908" />
+      <entry key="S2" value="1.184354906993592" />
+      <entry key="S5" value="1.7551031300023054" />
+      <entry key="S10" value="3.018773358729324" />
+      <entry key="S30" value="9.603578911360398" />
+      <entry key="S60" value="17.794769060388482" />
+      <entry key="M2" value="27.573750120972527" />
+      <entry key="M5" value="50.504000456140865" />
+      <entry key="M10" value="93.42097912231793" />
+      <entry key="M15" value="135.07060818376124" />
+      <entry key="M30" value="240.42342579262808" />
+      <entry key="H1" value="370.1596305334007" />
+      <entry key="H2" value="482.94717969186905" />
+      <entry key="H4" value="559.344349864514" />
+      <entry key="D1" value="636.7577176796148" />
+      <entry key="W1" value="651.4979760841218" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -101,29 +103,29 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.cidr.known.project.marker": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.readMode.enableVisualFormatting": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "cidr.known.project.marker": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "LineCreeps",
-    "junie.onboarding.icon.badge.shown": "true",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "to.speed.mode.migration.done": "true",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.readMode.enableVisualFormatting&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;cidr.known.project.marker&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;LineCreeps&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
     <configuration name="Start Unity" type="RunUnityExe" factoryName="Unity Executable">
       <option name="EXE_PATH" value="C:\Program Files\Unity\Hub\Editor\6000.3.9f1\Editor\Unity.exe" />
@@ -171,6 +173,7 @@
       <updated>1782759902560</updated>
       <workItem from="1782759904788" duration="85000" />
       <workItem from="1782760138889" duration="3117000" />
+      <workItem from="1783236482013" duration="6585000" />
     </task>
     <servers />
   </component>
