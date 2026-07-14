@@ -5,7 +5,7 @@ public class LineCreepMovement : MonoBehaviour
 {
    private CharacterController _characterController;
    private Vector3 _velocity;
-   private float _gravity;
+   private float _gravity = -9.81f;
 
    private void Awake()
    {
