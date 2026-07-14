@@ -11,9 +11,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fa417b1a-5413-402f-88a3-0196c492958f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/WaypointSystem/WaypointNavigation.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/WaypointSystem/WaypointNavigation.cs.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.DOTA_Prime/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.DOTA_Prime/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Materials/LineCreep/Body.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Materials/LineCreep/Body.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/DOTA/LineCreepsNPC.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/DOTA/LineCreepsNPC.unity" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -173,7 +173,7 @@
       <updated>1782759902560</updated>
       <workItem from="1782759904788" duration="85000" />
       <workItem from="1782760138889" duration="3117000" />
-      <workItem from="1783236482013" duration="12178000" />
+      <workItem from="1783236482013" duration="13593000" />
     </task>
     <servers />
   </component>
