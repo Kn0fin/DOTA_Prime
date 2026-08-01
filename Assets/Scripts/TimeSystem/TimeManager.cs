@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
-public class TimeManager : MonoBehaviour, ITimeProvider
+public class TimeManager : MonoBehaviour
 {
     [SerializeField] private int _cycleDuration = 60;
 

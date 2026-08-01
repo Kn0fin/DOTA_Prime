@@ -287,7 +287,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaypointSystem.Waypoint
   _previousWaypoint: {fileID: 0}
   _nextWaypoint: {fileID: 1523749168}
-  _wigth: 1
+  _width: 1
 --- !u!4 &144156486
 Transform:
   m_ObjectHideFlags: 0
@@ -349,7 +349,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaypointSystem.Waypoint
   _previousWaypoint: {fileID: 635680562}
   _nextWaypoint: {fileID: 0}
-  _wigth: 1
+  _width: 1
 --- !u!1 &367916148
 GameObject:
   m_ObjectHideFlags: 0
@@ -471,7 +471,8 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 403336711}
-  - component: {fileID: 403336710}
+  - component: {fileID: 403336713}
+  - component: {fileID: 403336712}
   m_Layer: 0
   m_Name: ScriptManager
   m_TagString: Untagged
@@ -479,21 +480,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &403336710
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 403336709}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 9fea02876a597f544b16c61617e96883, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::MapTime
-  _mapSeconds: 55
-  _mapMinutes: 0
-  _timerText: {fileID: 22187172}
 --- !u!4 &403336711
 Transform:
   m_ObjectHideFlags: 0
@@ -509,6 +495,33 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &403336712
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 403336709}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cb496845f6c07e443bb4fbc0f1e88c1f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::UIManager
+  _timeText: {fileID: 22187172}
+--- !u!114 &403336713
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 403336709}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a2aef779a625787468c5104b0d6080e3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TimeManager
+  _cycleDuration: 60
+  _offset: -10
 --- !u!1 &635680561
 GameObject:
   m_ObjectHideFlags: 0
@@ -540,7 +553,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaypointSystem.Waypoint
   _previousWaypoint: {fileID: 1523749168}
   _nextWaypoint: {fileID: 200767681}
-  _wigth: 1
+  _width: 1
 --- !u!4 &635680563
 Transform:
   m_ObjectHideFlags: 0
@@ -1019,7 +1032,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaypointSystem.Waypoint
   _previousWaypoint: {fileID: 144156485}
   _nextWaypoint: {fileID: 635680562}
-  _wigth: 1
+  _width: 1
 --- !u!4 &1523749169
 Transform:
   m_ObjectHideFlags: 0
