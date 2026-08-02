@@ -11,68 +11,26 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fa417b1a-5413-402f-88a3-0196c492958f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Events.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Events/CreepEvents.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Events/CreepEvents.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Interfaces/IAttacker.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Interfaces/IAttacker.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Interfaces/IDamageable.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Interfaces/IDamageable.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Interfaces/ISpawnable.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Interfaces/ISpawnable.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Interfaces/ITimeProvider.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Interfaces/ITimeProvider.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Data.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Data/CampConfig.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Data/CampConfig.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Data/CreepConfig.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Data/CreepConfig.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Data/WaveConfig.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Data/WaveConfig.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/CreepStateContext.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/CreepStateContext.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/CreepStateMachine.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/CreepStateMachine.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/ICreepState.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/ICreepState.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/States.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/States/AttackingState.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/States/AttackingState.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Combat.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Combat/AggroDetector.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Combat/AggroDetector.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Combat/CreepAttacker.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Combat/CreepAttacker.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Combat/CreepHealth.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Combat/CreepHealth.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Combat/CreepStats.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Combat/CreepStats.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/States/DeadState.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/States/DeadState.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/States/IdleState.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/States/IdleState.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/States/MovingState.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/States/MovingState.cs.meta" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/States/ReturningState.cs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/States/ReturningState.cs.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.DOTA_Prime/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.DOTA_Prime/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scenes/DOTA/LineCreepsNPC.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/DOTA/LineCreepsNPC.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/EventSystem.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepBase.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepBase/Attack.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepBase/Attack.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepBase/CreepBase.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepBase/CreepBase.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepBase/CreepData.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepBase/CreepData.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepBase/CreepRuntimeData.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepBase/CreepRuntimeData.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepBase/CreepStateMachine.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepBase/CreepStateMachine.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepBase/Health.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepBase/Health.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepBase/Movement.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepBase/Movement.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepPool.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepPool.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepSpawner.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/CreepSpawner.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/Interfaces/ICreepFactory.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/Interfaces/ICreepFactory.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/Interfaces/IPoolable.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/Interfaces/IPoolable.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/Interfaces/IWaveSpawner.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/Interfaces/IWaveSpawner.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/SpawnGroup.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/SpawnGroup.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/Wave.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/Wave.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/TimeSystem/ITimeProvider.cs" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/TimeSystem/ITimeProvider.cs.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/TimeSystem/TimeManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/TimeSystem/TimeManager.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Core/Interfaces/IAttacker.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Interfaces/IAttacker.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/StateMachine/States/AttackingState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/States/AttackingState.cs" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -83,6 +41,10 @@
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Combat/AggroDetector.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Combat/CreepAttacker.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Combat/CreepHealth.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Combat/CreepStats.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Data/CampConfig.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Data/CreepConfig.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Data/WaveConfig.cs" root0="FORCE_HIGHLIGHTING" />
@@ -90,6 +52,10 @@
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/StateMachine/CreepStateMachine.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/StateMachine/ICreepState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/StateMachine/States/AttackingState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/StateMachine/States/DeadState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/StateMachine/States/IdleState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/StateMachine/States/MovingState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/StateMachine/States/ReturningState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/WaypointSystem/Editor/WaypointManagerEditor.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/WaypointSystem/WaypointEditor.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/WaypointSystem/WaypointNavigation.cs" root0="FORCE_HIGHLIGHTING" />
@@ -104,61 +70,61 @@
   <component name="MetaFilesCheckinStateConfiguration" checkMetaFiles="true" />
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.845117840589744" />
-      <entry key="MS500" value="4.127450074710778" />
-      <entry key="S2" value="5.877668402600586" />
-      <entry key="S5" value="7.296435091262897" />
-      <entry key="S10" value="8.738621083962926" />
-      <entry key="S30" value="14.104272045317343" />
-      <entry key="S60" value="23.954377203471335" />
-      <entry key="M2" value="42.63742202499389" />
-      <entry key="M5" value="91.88667090603738" />
-      <entry key="M10" value="151.5793714912679" />
-      <entry key="M15" value="195.85807731269693" />
-      <entry key="M30" value="297.0926646668934" />
-      <entry key="H1" value="453.7445135595393" />
-      <entry key="H2" value="696.48246045891" />
-      <entry key="H4" value="994.835185480261" />
-      <entry key="D1" value="1510.385648102642" />
-      <entry key="W1" value="1643.95679792511" />
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000019961948488" />
+      <entry key="S5" value="1.0058503530067207" />
+      <entry key="S10" value="1.0973815458528782" />
+      <entry key="S30" value="1.8694818670403826" />
+      <entry key="S60" value="3.5079004271996275" />
+      <entry key="M2" value="11.265585755294119" />
+      <entry key="M5" value="56.527937732548054" />
+      <entry key="M10" value="141.549811440147" />
+      <entry key="M15" value="221.83595005095225" />
+      <entry key="M30" value="419.9885188820812" />
+      <entry key="H1" value="689.6411378246386" />
+      <entry key="H2" value="1033.6696965393241" />
+      <entry key="H4" value="1422.8544285910505" />
+      <entry key="D1" value="2093.44823801615" />
+      <entry key="W1" value="2270.059189021587" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="2.851456524418659E-32" />
-      <entry key="MS500" value="4.910148368276055E-7" />
-      <entry key="S2" value="0.030942601963971767" />
-      <entry key="S5" value="0.43722686574600494" />
-      <entry key="S10" value="1.2617356939674187" />
-      <entry key="S30" value="3.3292550982185967" />
-      <entry key="S60" value="6.001072790135552" />
-      <entry key="M2" value="11.314387268883204" />
-      <entry key="M5" value="23.749643300028538" />
-      <entry key="M10" value="36.63523506914241" />
-      <entry key="M15" value="44.90173266357352" />
-      <entry key="M30" value="60.27042061089739" />
-      <entry key="H1" value="80.06305359145944" />
-      <entry key="H2" value="112.07525199523705" />
-      <entry key="H4" value="156.74418657641138" />
-      <entry key="D1" value="242.45189145673478" />
-      <entry key="W1" value="265.76678206699415" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="1.6145763572684922E-123" />
+      <entry key="S2" value="2.0045396320502903E-31" />
+      <entry key="S5" value="5.257822152620222E-13" />
+      <entry key="S10" value="7.253239666817716E-7" />
+      <entry key="S30" value="0.010487061177936335" />
+      <entry key="S60" value="0.2174140125281941" />
+      <entry key="M2" value="1.6880049879066434" />
+      <entry key="M5" value="8.722810439577877" />
+      <entry key="M10" value="21.81905955361462" />
+      <entry key="M15" value="36.46789664129214" />
+      <entry key="M30" value="76.60914292647466" />
+      <entry key="H1" value="128.3220530654533" />
+      <entry key="H2" value="186.5083752593352" />
+      <entry key="H4" value="250.37003550017974" />
+      <entry key="D1" value="364.42745486557044" />
+      <entry key="W1" value="395.3690126556754" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.715582343218137" />
-      <entry key="MS500" value="3.6462606796340706" />
-      <entry key="S2" value="5.216457657115657" />
-      <entry key="S5" value="7.173626806979425" />
-      <entry key="S10" value="9.58373762973638" />
-      <entry key="S30" value="17.175585193677534" />
-      <entry key="S60" value="29.742673347446708" />
-      <entry key="M2" value="53.76422259635234" />
-      <entry key="M5" value="115.48313924475157" />
-      <entry key="M10" value="188.09535498294312" />
-      <entry key="M15" value="240.66051249456214" />
-      <entry key="M30" value="357.29292393178173" />
-      <entry key="H1" value="533.7569487276822" />
-      <entry key="H2" value="808.5182487830675" />
-      <entry key="H4" value="1151.5494317218374" />
-      <entry key="D1" value="1752.8292660940376" />
-      <entry key="W1" value="1909.7222704610567" />
+      <entry key="MS100" value="0.09807301223709386" />
+      <entry key="MS500" value="0.6285066872609142" />
+      <entry key="S2" value="0.8903850654807085" />
+      <entry key="S5" value="0.9588082276953852" />
+      <entry key="S10" value="1.0611614852083016" />
+      <entry key="S30" value="1.842523761565038" />
+      <entry key="S60" value="3.691545578659394" />
+      <entry key="M2" value="12.90643463043876" />
+      <entry key="M5" value="65.1674203961483" />
+      <entry key="M10" value="163.26567336574266" />
+      <entry key="M15" value="258.19393317939944" />
+      <entry key="M30" value="496.4908935488465" />
+      <entry key="H1" value="817.8762962312773" />
+      <entry key="H2" value="1220.1135014200202" />
+      <entry key="H4" value="1673.179227830503" />
+      <entry key="D1" value="2457.8640538291534" />
+      <entry key="W1" value="2665.4263767309453" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -249,6 +215,7 @@
       <workItem from="1785258644336" duration="5119000" />
       <workItem from="1785605150414" duration="1792000" />
       <workItem from="1785607906230" duration="6816000" />
+      <workItem from="1785676808245" duration="6136000" />
     </task>
     <servers />
   </component>

@@ -63,11 +63,11 @@ public class AttackingState
     {
         if (context.IsJungleCreep)
         {
-            context.StateMachine.TransitionTo(new ReturningState);
+            context.StateMachine.TransitionTo(new ReturningState());
         }
         else
         {
-            context.StateMachine.TransitionTo(new MovingState);
+            context.StateMachine.TransitionTo(new MovingState());
         }
     }
     

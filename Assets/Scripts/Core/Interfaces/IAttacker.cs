@@ -10,5 +10,5 @@ public interface IAttacker
     
     Team Team { get; }
     
-    Transform Transform { get; }
+    Transform Transform { get; }3
 }
