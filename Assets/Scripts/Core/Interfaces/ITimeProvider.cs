@@ -1,6 +1,7 @@
 ﻿public interface ITimeProvider
 {
-    void GetCurrentTime();
+    void GetCurrentTime(out int minutes, out int seconds);
+
 
     float Offset { get; }
 }

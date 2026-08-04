@@ -1,10 +1,9 @@
-﻿using Unity.VisualScripting;
-using UnityEngine;
+﻿using UnityEngine;
 
-public class AttackingState
+public class AttackingState : ICreepState
 {
     public string Name => "Attacking";
-    
+
     public void Enter(CreepStateContext context)
     {
     }
@@ -17,7 +16,7 @@ public class AttackingState
             return;
         }
         
-        if(context.IsJungleCreep)
+        if (context.IsJungleCreep)
         {
             float distanceFromHome = Vector3.Distance(
                 context.Transform.position, context.HomePosition);
@@ -28,9 +27,18 @@ public class AttackingState
                 return;
             }
         }
-
+        
         if (context.AggroDetector == null || !context.AggroDetector.HasTarget)
         {
+            OnTargetLost(context);
+            return;
+        }
+
+        IDamageable target = context.AggroDetector.CurrentTarget;
+        
+        if (target == null || !target.IsAlive)
+        {
+            context.AggroDetector.ClearTarget();
             OnTargetLost(context);
             return;
         }
@@ -54,7 +62,7 @@ public class AttackingState
             }
         }
     }
-    
+
     public void Exit(CreepStateContext context)
     {
     }
@@ -70,5 +78,4 @@ public class AttackingState
             context.StateMachine.TransitionTo(new MovingState());
         }
     }
-    
 }
