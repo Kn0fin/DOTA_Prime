@@ -18,9 +18,11 @@ GameObject:
   - component: {fileID: 984245932303267208}
   - component: {fileID: 2986897364998593041}
   - component: {fileID: 5573723353118509197}
-  m_Layer: 0
+  - component: {fileID: 2509822813440630297}
+  - component: {fileID: -5166956944928069730}
+  m_Layer: 8
   m_Name: Creep_Siege_Dire
-  m_TagString: Creep
+  m_TagString: Dire_Creep
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -175,6 +177,41 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee5e1bd910694cbfb7db4f2568d472d0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CreepStateMachine
+--- !u!114 &2509822813440630297
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1001213528520769392}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edc1bba99211411ea730a4b5efb08aee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CreepEntity
+--- !u!136 &-5166956944928069730
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1001213528520769392}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.5
+  m_Height: 2.0041013
+  m_Direction: 1
+  m_Center: {x: 0, y: 1.001199, z: 0}
 --- !u!1 &6079215981013291481
 GameObject:
   m_ObjectHideFlags: 0
@@ -186,7 +223,7 @@ GameObject:
   - component: {fileID: 3880368501562315860}
   - component: {fileID: 7848956338534923881}
   - component: {fileID: 3781533219620718722}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Sword
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -276,7 +313,7 @@ GameObject:
   - component: {fileID: 4412972781069752727}
   - component: {fileID: 8014526849827253480}
   - component: {fileID: 5440708454055232133}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -366,7 +403,7 @@ GameObject:
   - component: {fileID: 7920898402210394483}
   - component: {fileID: 4824013153061809654}
   - component: {fileID: 7247016316396931385}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Sphere
   m_TagString: Untagged
   m_Icon: {fileID: 0}

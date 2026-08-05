@@ -11,23 +11,23 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="fa417b1a-5413-402f-88a3-0196c492958f" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Navigation/JunglePatrol.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Navigation/JunglePatrol.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Spawning/JungleCampSpawner.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Spawning/JungleCampSpawner.cs.meta" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Spawning/SpawnManager.cs" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Assets/Scripts/Spawning/SpawnManager.cs.meta" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/.idea.DOTA_Prime/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.idea.DOTA_Prime/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Materials/LineCreep/Aye.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Materials/LineCreep/Aye.mat.meta" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Materials/LineCreep/Body.mat" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Materials/LineCreep/Body.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Configs/Waves/Waves_Melee_Creep_Dire.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Configs/Waves/Waves_Melee_Creep_Dire.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Configs/Waves/Waves_Melee_Creep_Radiant.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Configs/Waves/Waves_Melee_Creep_Radiant.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Creeps/Creep_Jungle.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Creeps/Creep_Jungle.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Creeps/Creep_Melee_Dire.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Creeps/Creep_Melee_Dire.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Creeps/Creep_Melee_Radiant.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Creeps/Creep_Melee_Radiant.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Creeps/Creep_Ranged_Dire.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Creeps/Creep_Ranged_Dire.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Creeps/Creep_Ranged_Radiant.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Creeps/Creep_Ranged_Radiant.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Creeps/Creep_Siege_Dire.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Creeps/Creep_Siege_Dire.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Prefabs/Creeps/Creep_Siege_Radiant.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Prefabs/Creeps/Creep_Siege_Radiant.prefab" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scenes/DOTA/LineCreepsNPC.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/DOTA/LineCreepsNPC.unity" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Combat/AggroDetector.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Combat/AggroDetector.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Core/Interfaces/IAttacker.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Interfaces/IAttacker.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Core/Interfaces/ITimeProvider.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Core/Interfaces/ITimeProvider.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/LineCreep/LineCreepNavigationController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/LineCreep/LineCreepNavigationController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/Spawning/LaneWaveSpawners.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/Spawning/LaneWaveSpawners.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scripts/StateMachine/CreepStateMachine.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/CreepStateMachine.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Assets/Scripts/StateMachine/States/AttackingState.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/StateMachine/States/AttackingState.cs" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Assets/Scripts/TimeSystem/TimeManager.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scripts/TimeSystem/TimeManager.cs" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/TagManager.asset" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -46,10 +46,8 @@
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Data/CampConfig.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Data/CreepConfig.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Data/WaveConfig.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Navigation.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Navigation/JunglePatrol.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Spawning/JungleCampSpawner.cs" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/Assets/Scripts/Spawning/LaneWaveSoawners.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/Spawning/SpawnManager.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/StateMachine/CreepStateContext.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/StateMachine/CreepStateMachine.cs" root0="FORCE_HIGHLIGHTING" />
@@ -59,6 +57,8 @@
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/StateMachine/States/IdleState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/StateMachine/States/MovingState.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/StateMachine/States/ReturningState.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/UISystem/CreepHealthBar.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Scripts/UISystem/CreepManaBar.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/WaypointSystem/Editor/WaypointManagerEditor.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/WaypointSystem/WaypointEditor.cs" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/Assets/Scripts/WaypointSystem/WaypointNavigation.cs" root0="FORCE_HIGHLIGHTING" />
@@ -223,6 +223,8 @@
       <workItem from="1785868033751" duration="7000" />
       <workItem from="1785868062952" duration="443000" />
       <workItem from="1785868749060" duration="39000" />
+      <workItem from="1785940130214" duration="4997000" />
+      <workItem from="1785946679760" duration="2913000" />
     </task>
     <servers />
   </component>

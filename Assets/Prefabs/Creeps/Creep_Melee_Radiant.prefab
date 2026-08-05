@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 7670979436788706338}
   - component: {fileID: 8787347563051849460}
   - component: {fileID: 5870525211280068962}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Sphere
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -101,7 +101,7 @@ GameObject:
   - component: {fileID: 6636523207961868189}
   - component: {fileID: 8285052875098533114}
   - component: {fileID: 922896800967051483}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Body
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -198,9 +198,11 @@ GameObject:
   - component: {fileID: 8985727621865947065}
   - component: {fileID: 4722799694381525259}
   - component: {fileID: 5872920691950838334}
-  m_Layer: 0
+  - component: {fileID: 5690447786615007416}
+  - component: {fileID: -6538636520280638227}
+  m_Layer: 8
   m_Name: Creep_Melee_Radiant
-  m_TagString: Creep
+  m_TagString: Radiant_Creep
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -355,6 +357,41 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ee5e1bd910694cbfb7db4f2568d472d0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CreepStateMachine
+--- !u!114 &5690447786615007416
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7242192205285133804}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: edc1bba99211411ea730a4b5efb08aee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CreepEntity
+--- !u!136 &-6538636520280638227
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7242192205285133804}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.5
+  m_Height: 2.0041013
+  m_Direction: 1
+  m_Center: {x: 0, y: 1.001199, z: 0}
 --- !u!1 &7619744237176865014
 GameObject:
   m_ObjectHideFlags: 0
@@ -366,7 +403,7 @@ GameObject:
   - component: {fileID: 3131744184470220147}
   - component: {fileID: 2681719829815579610}
   - component: {fileID: 661574824693338927}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Sword
   m_TagString: Untagged
   m_Icon: {fileID: 0}

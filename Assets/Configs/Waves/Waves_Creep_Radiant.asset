@@ -10,13 +10,13 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 71c8aa5976b3444c9623aeeccb9f6fdc, type: 3}
-  m_Name: Waves_Melee_Creep_Radiant
+  m_Name: Waves_Creep_Radiant
   m_EditorClassIdentifier: Assembly-CSharp::WaveConfig
   _meleeCreepConfig: {fileID: 11400000, guid: 06bfec719d0444444965c339bac4f976, type: 2}
-  _meleeCount: 3
-  _rangedCreepConfig: {fileID: 0}
-  _rangedCount: 1
-  _siegeCreepConfig: {fileID: 0}
+  _meleeCount: 1
+  _rangedCreepConfig: {fileID: 11400000, guid: bf782113b93d98a4797aee5180d4a899, type: 2}
+  _rangedCount: 0
+  _siegeCreepConfig: {fileID: 11400000, guid: bc854c0b45c4ab242a78e5d2f335b9d3, type: 2}
   _siegeIntervalMinutes: 3
   _waveIntervalSeconds: 30
   _spawnDelay: 0.3

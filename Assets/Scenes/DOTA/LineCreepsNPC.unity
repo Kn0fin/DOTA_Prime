@@ -318,7 +318,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaypointSystem.Waypoint
   _previousWaypoint: {fileID: 0}
   _nextWaypoint: {fileID: 1523749168}
-  _width: 1
+  _width: 2
 --- !u!4 &144156486
 Transform:
   m_ObjectHideFlags: 0
@@ -328,7 +328,7 @@ Transform:
   m_GameObject: {fileID: 144156484}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -71.1, y: 0, z: 72.36}
+  m_LocalPosition: {x: -71.1, y: 0, z: -39.56}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -414,6 +414,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::SpawnManager
   _laneSpawners:
   - {fileID: 2128044744}
+  - {fileID: 1205954913}
   _jungleSpawners: []
   _waveIntervalSeconds: 30
   _jungleRespawnSeconds: 60
@@ -494,7 +495,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaypointSystem.Waypoint
   _previousWaypoint: {fileID: 635680562}
   _nextWaypoint: {fileID: 953094644}
-  _width: 1
+  _width: 2
 --- !u!1 &367916148
 GameObject:
   m_ObjectHideFlags: 0
@@ -704,7 +705,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaypointSystem.Waypoint
   _previousWaypoint: {fileID: 1523749168}
   _nextWaypoint: {fileID: 200767681}
-  _width: 1
+  _width: 2
 --- !u!4 &635680563
 Transform:
   m_ObjectHideFlags: 0
@@ -751,7 +752,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaypointSystem.Waypoint
   _previousWaypoint: {fileID: 200767681}
   _nextWaypoint: {fileID: 0}
-  _width: 1
+  _width: 2
 --- !u!4 &953094645
 Transform:
   m_ObjectHideFlags: 0
@@ -761,7 +762,7 @@ Transform:
   m_GameObject: {fileID: 953094643}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: -0.7071068, z: 0, w: 0.7071068}
-  m_LocalPosition: {x: 71.63, y: 0, z: -63.520004}
+  m_LocalPosition: {x: -47.6, y: 0, z: -63.520004}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1098,6 +1099,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1205954912}
+  - component: {fileID: 1205954913}
   m_Layer: 0
   m_Name: LaneSpawner_Radiant_Top
   m_TagString: Untagged
@@ -1120,6 +1122,23 @@ Transform:
   m_Children: []
   m_Father: {fileID: 954754113}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1205954913
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1205954911}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47a6f1d728fa42f7a508d9a5fce16b51, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::LaneWaveSpawner
+  _waveConfig: {fileID: 11400000, guid: 6b43ede668d7bc24bbb38c0032671b20, type: 2}
+  _team: 0
+  _lane: 0
+  _spawnPoint: {fileID: 953094645}
+  _initialWaypoint: {fileID: 953094644}
 --- !u!1 &1310408044
 GameObject:
   m_ObjectHideFlags: 0
@@ -1402,7 +1421,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::WaypointSystem.Waypoint
   _previousWaypoint: {fileID: 144156485}
   _nextWaypoint: {fileID: 635680562}
-  _width: 1
+  _width: 2
 --- !u!4 &1523749169
 Transform:
   m_ObjectHideFlags: 0
@@ -1640,7 +1659,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TimeManager
   _cycleDuration: 60
-  _offset: -10
+  _offset: 175
 --- !u!1 &1925094693
 GameObject:
   m_ObjectHideFlags: 0

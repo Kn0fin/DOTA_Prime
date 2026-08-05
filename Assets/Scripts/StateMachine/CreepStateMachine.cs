@@ -4,9 +4,9 @@ public class CreepStateMachine : MonoBehaviour
 {
     private ICreepState _currentState;
     private CreepStateContext _context;
-    
+
     public ICreepState CurrentState => _currentState;
-    
+
     public string CurrentStateName => _currentState?.Name ?? "None";
     
     public void Initialize(CreepStateContext context, ICreepState initialState)
@@ -15,7 +15,6 @@ public class CreepStateMachine : MonoBehaviour
         _context.StateMachine = this;
         TransitionTo(initialState);
     }
-    
     
     public void TransitionTo(ICreepState newState)
     {
@@ -27,13 +26,11 @@ public class CreepStateMachine : MonoBehaviour
 
         CreepEvents.RaiseStateChanged(gameObject, _currentState.Name);
     }
-    
 
     private void Update()
     {
         _currentState?.Update(_context);
     }
-    
     
     public void Reset()
     {

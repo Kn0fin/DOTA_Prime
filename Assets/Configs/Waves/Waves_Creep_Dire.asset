@@ -10,12 +10,12 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 71c8aa5976b3444c9623aeeccb9f6fdc, type: 3}
-  m_Name: Waves_Melee_Creep_Dire
+  m_Name: Waves_Creep_Dire
   m_EditorClassIdentifier: Assembly-CSharp::WaveConfig
   _meleeCreepConfig: {fileID: 11400000, guid: af42a7aaa8f9f3e49bf82ff22ae98bb8, type: 2}
-  _meleeCount: 3
+  _meleeCount: 1
   _rangedCreepConfig: {fileID: 11400000, guid: 8077415c0042ff14895e806944e0087e, type: 2}
-  _rangedCount: 1
+  _rangedCount: 0
   _siegeCreepConfig: {fileID: 11400000, guid: 88fad52361f4a5e438abc4d9a1e35687, type: 2}
   _siegeIntervalMinutes: 3
   _waveIntervalSeconds: 30

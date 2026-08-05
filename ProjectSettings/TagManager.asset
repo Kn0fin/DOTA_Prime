@@ -5,6 +5,8 @@ TagManager:
   serializedVersion: 3
   tags:
   - Creep
+  - Radiant_Creep
+  - Dire_Creep
   layers:
   - Default
   - TransparentFX

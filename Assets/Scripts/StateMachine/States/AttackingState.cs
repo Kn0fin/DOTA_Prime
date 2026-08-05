@@ -43,6 +43,13 @@ public class AttackingState : ICreepState
             return;
         }
         
+        if (target.Team == context.Team)
+        {
+            context.AggroDetector.ClearTarget();
+            OnTargetLost(context);
+            return;
+        }
+        
         float distanceToTarget = Vector3.Distance(
             context.Transform.position, target.Transform.position);
 
@@ -56,6 +63,19 @@ public class AttackingState : ICreepState
         }
         else
         {
+            if (context.Navigation != null)
+            {
+                context.Navigation.SetDestination(
+                    context.Transform.position, "Attacking");
+            }
+            
+            Vector3 lookDir = target.Transform.position - context.Transform.position;
+            lookDir.y = 0;
+            if (lookDir.sqrMagnitude > 0.01f)
+            {
+                context.Transform.rotation = Quaternion.LookRotation(lookDir);
+            }
+            
             if (context.CreepAttacker != null)
             {
                 context.CreepAttacker.TryAttack(target);

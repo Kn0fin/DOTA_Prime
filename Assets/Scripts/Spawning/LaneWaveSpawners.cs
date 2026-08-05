@@ -44,7 +44,7 @@ public class LaneWaveSpawner : MonoBehaviour
     private IEnumerator SpawnWaveCoroutine(int gameTimeMinutes)
     {
         float delay = _waveConfig.SpawnDelay;
-        
+
         for (int i = 0; i < _waveConfig.MeleeCount; i++)
         {
             SpawnCreep(_waveConfig.MeleeCreepConfig, gameTimeMinutes);
@@ -79,6 +79,14 @@ public class LaneWaveSpawner : MonoBehaviour
 
         if (creepObj == null) return;
         
+        creepObj.name = $"{_team}_{config.DisplayName}_{_waveNumber}";
+        
+        CreepStats stats = creepObj.GetComponent<CreepStats>();
+        if (stats != null)
+        {
+            stats.Initialize(config, gameTimeMinutes);
+        }
+        
         ISpawnable spawnable = creepObj.GetComponent<ISpawnable>();
         if (spawnable != null)
         {
@@ -90,15 +98,8 @@ public class LaneWaveSpawner : MonoBehaviour
         {
             waypointNav.SetInitialWaypoint(_initialWaypoint);
         }
-
-        CreepStats stats = creepObj.GetComponent<CreepStats>();
-        if (stats != null)
-        {
-            stats.Initialize(config, gameTimeMinutes);
-        }
     }
-    
-    /// Прогрев пула для этого спавнера.
+
     public void PrewarmPool()
     {
         if (_waveConfig == null) return;
